@@ -1,0 +1,14 @@
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/bin/Debug/net9.0/Bogdan8
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/bin/Debug/net9.0/Bogdan8.deps.json
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/bin/Debug/net9.0/Bogdan8.runtimeconfig.json
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/bin/Debug/net9.0/Bogdan8.dll
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/bin/Debug/net9.0/Bogdan8.pdb
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/obj/Debug/net9.0/Bogdan8.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/obj/Debug/net9.0/Bogdan8.AssemblyInfoInputs.cache
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/obj/Debug/net9.0/Bogdan8.AssemblyInfo.cs
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/obj/Debug/net9.0/Bogdan8.csproj.CoreCompileInputs.cache
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/obj/Debug/net9.0/Bogdan8.dll
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/obj/Debug/net9.0/refint/Bogdan8.dll
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/obj/Debug/net9.0/Bogdan8.pdb
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/obj/Debug/net9.0/Bogdan8.genruntimeconfig.cache
+/Users/bogdan/Desktop/c#/TsibriyBogdan/Bogdan8/obj/Debug/net9.0/ref/Bogdan8.dll
